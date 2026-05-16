@@ -1,0 +1,71 @@
+from aiogram.fsm.state import State, StatesGroup
+
+class Common(StatesGroup):
+    start = State()
+    worker = State()
+    employer = State()
+
+class WorkerReg(StatesGroup):
+    type = State()
+    name = State()
+    district = State()
+    profession = State()
+    end_reg = State()
+    edit_reg = State()
+    edit_value = State()
+
+class EmployerReg(StatesGroup):
+    inn = State()
+    company_name = State()
+    connection = State()
+    end_reg = State()
+    edit_reg = State()
+    edit_value = State()
+
+class Worker(StatesGroup):
+    main = State()
+    profile = State()
+    edit_profile = State()
+    edit_value = State()
+    achievements = State()
+    add_achievement = State()
+    save_achievement = State()
+    delete_achievement = State()
+    search_job = State()
+    confirm_pass = State()
+    active_vacancy = State()
+    help = State()
+
+class Employer(StatesGroup):
+    main = State()
+    company = State()
+    edit_company = State()
+    edit_field = State()
+    vac_time = State()
+    vac_address = State()
+    vac_payment = State()
+    end_vac = State()
+    edit_vac = State()
+    edit_value = State()
+    my_vacancy = State()
+    check_vacancy = State()
+    vacancy = State()
+    edit_vacancy = State()
+    wait_value = State()
+    delete_vacancy = State()
+    help = State()
+
+class Admin(StatesGroup):
+    panel = State()
+    statistics = State()
+    vac_time = State()
+    vac_address = State()
+    vac_payment = State()
+    end_vac = State()
+    edit_vac = State()
+    edit_value = State()
+    mailing = State()
+    add_admin = State()
+    delete_admin = State()
+    ban_user = State()
+    unban_user = State()
